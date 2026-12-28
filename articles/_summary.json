@@ -1,6 +1,17 @@
 {
-  "ts": "2026-12-27 19:28:17",
+  "ts": "2026-12-28 05:34:43",
   "v": "8.4",
-  "new_count": 0,
-  "articles": []
+  "new_count": 2,
+  "articles": [
+    {
+      "url": "https://www.caixinglobal.com/2026-12-28/beijing-faces-secondary-school-squeeze-as-kindergarten-enrollment-falls-102519537.html",
+      "title": "Beijing Faces Secondary School Squeeze as Kindergarten Enrollment Falls",
+      "word_count": 631
+    },
+    {
+      "url": "https://www.caixinglobal.com/2026-12-28/china-investigates-former-jiangxi-executive-vice-governor-102519510.html",
+      "title": "China Investigates Former Jiangxi Executive Vice Governor",
+      "word_count": 568
+    }
+  ]
 }
